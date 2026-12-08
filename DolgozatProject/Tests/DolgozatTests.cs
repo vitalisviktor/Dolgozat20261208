@@ -271,5 +271,54 @@ namespace DolgozatProject.Tests
 
         }
 
+        [Test]
+
+        public void Ervenytelen()
+        {
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+
+            d.PontFelvesz(-1);
+            d.PontFelvesz(-1);
+            d.PontFelvesz(-1);
+            d.PontFelvesz(-1);
+            d.PontFelvesz(-1);
+
+
+            Assert.That(d.Ervenytelen, Is.True);
+
+        }
+
+        [Test]
+
+        public void NotErvenytelen()
+        {
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+
+            d.PontFelvesz(-1);
+            d.PontFelvesz(-1);
+            d.PontFelvesz(-1);
+            d.PontFelvesz(-1);
+
+            Assert.That(d.Ervenytelen, Is.False);
+
+        }
+
+        [Test]
+
+        public void EmptyErvenytelen()
+        {
+            Assert.That(() => d.Ervenytelen, Throws.InvalidOperationException);
+
+        }
+
+
     }
 }
