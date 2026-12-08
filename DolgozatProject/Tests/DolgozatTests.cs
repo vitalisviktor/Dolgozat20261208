@@ -112,7 +112,7 @@ namespace DolgozatProject.Tests
             Assert.That(d.MindenkiMegirta(), Is.False);
 
         }
-
+        [Test]
         public void MindenkiMegirtaHundred()
         {
             for (int i = 0; i < 100; i++)
@@ -129,6 +129,7 @@ namespace DolgozatProject.Tests
             Assert.That(d.MindenkiMegirta(), Is.False);
 
         }
+
 
     }
 }
