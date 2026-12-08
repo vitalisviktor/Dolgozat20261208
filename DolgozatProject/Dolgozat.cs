@@ -122,6 +122,22 @@ namespace DolgozatProject
                 return x;
 
             } }
-        public bool Ervenytelen { get { return false; } }
+        public bool Ervenytelen { get {
+                int x = 0;
+                if(pontok.Count == 0)
+                {
+                    throw new InvalidOperationException("A pontok lista üres.");
+                }
+                
+                foreach(int i in pontok)
+                {
+                    if(i == -1)
+                    {
+                        x++;
+                    }
+                }
+                return x >= pontok.Count / 2.0;
+            
+            } }
     }
 }
