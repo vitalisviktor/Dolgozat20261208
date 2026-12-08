@@ -2,9 +2,9 @@
 using System.Collections.Generic;
 using System.Text;
 
-namespace DolgozatProject
+namespace DolgozatProject.Tests
 {
-    internal class Tests
+    internal class DolgozatTests
     {
     }
 }
