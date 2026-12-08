@@ -1,9 +1,7 @@
-﻿using System.Runtime.InteropServices;
-
-namespace DolgozatProject
+﻿namespace DolgozatProject
 {
 
-    
+
     public class Dolgozat
     {
         internal List<int> pontok;
@@ -16,13 +14,13 @@ namespace DolgozatProject
 
         public void PontFelvesz(int x)
         {
-            if(x < -1)
+            if (x < -1)
             {
-                throw new ArgumentException("A pontszám nem lehet negatív, és nem -1");
+                throw new ArgumentException("A pontszám nem lehet negatív, és nem -1.");
             }
             else if (x > 100)
             {
-                throw new ArgumentException("A pontszám nem lehet nagyobb 100-nál");
+                throw new ArgumentException("A pontszám nem lehet nagyobb 100-nál.");
             }
             else
             {
@@ -32,14 +30,14 @@ namespace DolgozatProject
 
         public bool MindenkiMegirta()
         {
-            if(pontok.Count == 0)
+            if (pontok.Count == 0)
             {
-                throw new InvalidOperationException();
+                throw new InvalidOperationException("A pontok lista üres.");
             }
 
             bool mindenki = true;
 
-            foreach(int x in pontok)
+            foreach (int x in pontok)
             {
                 if (x == -1)
                 {
@@ -56,15 +54,15 @@ namespace DolgozatProject
         {
             if (pontok.Count == 0)
             {
-                throw new InvalidOperationException();
+                throw new InvalidOperationException("A pontok lista üres.");
             }
 
             if (kivalok < 0)
             {
-                throw new ArgumentException("A kiválók száma nem lehet negatív");
+                throw new ArgumentException("A kiválók száma nem lehet negatív.");
             }
             int x = 0;
-            foreach(int i in pontok)
+            foreach (int i in pontok)
             {
                 if (i >= 81)
                 {
@@ -77,67 +75,102 @@ namespace DolgozatProject
         }
 
 
-        public int Bukas { get {
+        public int Bukas
+        {
+            get
+            {
                 int x = 0;
                 foreach (int i in pontok)
                 {
-                    if (i > -1 && i < 50) {
-                        x++;
-                    } }
-                return x;
-            } }
-        public int Elegseges { get { 
-            int x = 0;
-                foreach(int i in pontok){
-                if (i >= 50 && i <= 60)
+                    if (i > -1 && i < 50)
                     {
                         x++;
-                }}
+                    }
+                }
                 return x;
-            } }
-        public int Kozepes { get { 
-            int x = 0;
-                foreach(int i in pontok){
-                if (i >= 61 && i <= 70)
+            }
+        }
+        public int Elegseges
+        {
+            get
+            {
+                int x = 0;
+                foreach (int i in pontok)
+                {
+                    if (i >= 50 && i <= 60)
                     {
                         x++;
-                }}
+                    }
+                }
                 return x;
-            } }
-        public int Jo { get { 
-            int x = 0;
-                foreach(int i in pontok){
-                if (i >= 71 && i <= 80)
+            }
+        }
+        public int Kozepes
+        {
+            get
+            {
+                int x = 0;
+                foreach (int i in pontok)
+                {
+                    if (i >= 61 && i <= 70)
                     {
                         x++;
-                }}
+                    }
+                }
                 return x;
-            } }
-        public int Jeles { get { 
-            int x = 0;
-                foreach(int i in pontok){
-                if (i >= 81){
+            }
+        }
+        public int Jo
+        {
+            get
+            {
+                int x = 0;
+                foreach (int i in pontok)
+                {
+                    if (i >= 71 && i <= 80)
+                    {
                         x++;
-                }}
+                    }
+                }
+                return x;
+            }
+        }
+        public int Jeles
+        {
+            get
+            {
+                int x = 0;
+                foreach (int i in pontok)
+                {
+                    if (i >= 81)
+                    {
+                        x++;
+                    }
+                }
                 return x;
 
-            } }
-        public bool Ervenytelen { get {
+            }
+        }
+        public bool Ervenytelen
+        {
+            get
+            {
                 int x = 0;
-                if(pontok.Count == 0)
+                if (pontok.Count == 0)
                 {
                     throw new InvalidOperationException("A pontok lista üres.");
                 }
-                
-                foreach(int i in pontok)
+
+                foreach (int i in pontok)
                 {
-                    if(i == -1)
+                    if (i == -1)
                     {
                         x++;
                     }
                 }
                 return x >= pontok.Count / 2.0;
-            
-            } }
+
+            }
+        }
     }
 }
