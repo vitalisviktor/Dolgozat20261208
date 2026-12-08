@@ -1,10 +1,25 @@
-﻿using System;
+﻿using NUnit.Framework;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
 namespace DolgozatProject.Tests
 {
+
+    [TestFixture]
     internal class DolgozatTests
     {
+
+        [SetUp]
+
+        public void Setup()
+        {
+            Dolgozat d = new Dolgozat();
+        }
+
+
+
+
+
     }
 }
