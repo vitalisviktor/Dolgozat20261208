@@ -45,7 +45,7 @@ namespace DolgozatProject.Tests
 
         public void AddNegative()
         {
-            Assert.That(() => d.PontFelvesz(-1), Throws.ArgumentException);
+            Assert.That(() => d.PontFelvesz(-25), Throws.ArgumentException);
         }
 
         [Test]

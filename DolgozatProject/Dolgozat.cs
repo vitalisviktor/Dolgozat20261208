@@ -16,7 +16,18 @@ namespace DolgozatProject
 
         public void PontFelvesz(int x)
         {
-
+            if(x < -1)
+            {
+                throw new ArgumentException("A pontszám nem lehet negatív, és nem -1");
+            }
+            else if (x > 100)
+            {
+                throw new ArgumentException("A pontszám nem lehet nagyobb 100-nál");
+            }
+            else
+            {
+                pontok.Add(x);
+            }
         }
 
         public bool MindenkiMegirta()
