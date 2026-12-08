@@ -146,7 +146,7 @@ namespace DolgozatProject.Tests
 
         [Test]
 
-        public void Bukas()
+        public void BukasTobb()
         {
             d.PontFelvesz(-1);
             d.PontFelvesz(0);
@@ -171,7 +171,7 @@ namespace DolgozatProject.Tests
 
         [Test]
 
-        public void Elegseges()
+        public void ElegsegesTobb()
         {
             d.PontFelvesz(49);
             d.PontFelvesz(50);
@@ -198,7 +198,7 @@ namespace DolgozatProject.Tests
 
         [Test]
 
-        public void Kozepes()
+        public void KozepesTobb()
         {
             d.PontFelvesz(60);
             d.PontFelvesz(61);
@@ -224,7 +224,7 @@ namespace DolgozatProject.Tests
 
         [Test]
 
-        public void Jo()
+        public void JoTobb()
         {
             d.PontFelvesz(70);
             d.PontFelvesz(71);
@@ -250,7 +250,7 @@ namespace DolgozatProject.Tests
 
         [Test]
 
-        public void Jeles()
+        public void JelesTobb()
         {
             d.PontFelvesz(80);
             d.PontFelvesz(81);
