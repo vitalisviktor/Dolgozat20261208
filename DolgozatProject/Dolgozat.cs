@@ -32,7 +32,24 @@ namespace DolgozatProject
 
         public bool MindenkiMegirta()
         {
-            return true;
+            if(pontok.Count == 0)
+            {
+                throw new InvalidOperationException();
+            }
+
+            bool mindenki = true;
+
+            foreach(int x in pontok)
+            {
+                if (x == -1)
+                {
+                    mindenki = false;
+                }
+            }
+
+
+            return mindenki;
+
         }
 
         public bool Gyanus(int kivalok)
