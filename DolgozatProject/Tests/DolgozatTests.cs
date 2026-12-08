@@ -263,7 +263,13 @@ namespace DolgozatProject.Tests
 
         }
 
-        
+        [Test]
+
+        public void UresGyanus()
+        {
+            Assert.That(() => d.Gyanus(5), Throws.InvalidOperationException);
+
+        }
 
     }
 }

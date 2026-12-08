@@ -54,6 +54,11 @@ namespace DolgozatProject
 
         public bool Gyanus(int kivalok)
         {
+            if (pontok.Count == 0)
+            {
+                throw new InvalidOperationException();
+            }
+
             if (kivalok < 0)
             {
                 throw new ArgumentException("A kiválók száma nem lehet negatív");
