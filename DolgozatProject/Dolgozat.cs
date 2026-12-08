@@ -6,7 +6,7 @@ namespace DolgozatProject
     
     public class Dolgozat
     {
-        private List<int> pontok;
+        public List<int> pontok;
 
         public Dolgozat()
         {
@@ -14,27 +14,27 @@ namespace DolgozatProject
         }
 
 
-        void PontFelvesz(int x)
+        public void PontFelvesz(int x)
         {
 
         }
 
-        bool MindenkiMegirta()
+        public bool MindenkiMegirta()
         {
             return true;
         }
 
-        bool Gyanus(int kivalok)
+        public bool Gyanus(int kivalok)
         {
             return false;
         }
 
 
-        int Bukas { get { return 0; } }
-        int Elegseges { get { return 0; } }
-        int Kozepes { get { return 0; } }
-        int Jo { get { return 0; } }
-        int Jeles { get { return 0; } }
-        bool Ervenytelen { get { return false; } }
+        public int Bukas { get { return 0; } }
+        public int Elegseges { get { return 0; } }
+        public int Kozepes { get { return 0; } }
+        public int Jo { get { return 0; } }
+        public int Jeles { get { return 0; } }
+        public bool Ervenytelen { get { return false; } }
     }
 }
