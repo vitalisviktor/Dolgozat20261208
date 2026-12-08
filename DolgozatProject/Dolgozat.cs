@@ -6,7 +6,7 @@ namespace DolgozatProject
     
     public class Dolgozat
     {
-        public List<int> pontok;
+        internal List<int> pontok;
 
         public Dolgozat()
         {
