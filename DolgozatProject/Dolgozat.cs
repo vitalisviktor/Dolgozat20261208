@@ -54,7 +54,21 @@ namespace DolgozatProject
 
         public bool Gyanus(int kivalok)
         {
-            return false;
+            if (kivalok < 0)
+            {
+                throw new ArgumentException("A kiválók száma nem lehet negatív");
+            }
+            int x = 0;
+            foreach(int i in pontok)
+            {
+                if (i >= 81)
+                {
+                    x++;
+                }
+            }
+
+            return x > kivalok;
+
         }
 
 
