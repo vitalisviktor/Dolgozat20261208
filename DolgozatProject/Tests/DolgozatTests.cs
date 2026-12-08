@@ -130,6 +130,102 @@ namespace DolgozatProject.Tests
 
         }
 
+        [Test]
+
+        public void BukasZero()
+        {
+            Assert.That(d.Bukas, Is.EqualTo(0));
+
+        }
+
+        [Test]
+
+        public void Bukas()
+        {
+            d.PontFelvesz(0);
+            d.PontFelvesz(25);
+            d.PontFelvesz(49);
+            d.PontFelvesz(50);
+            Assert.That(d.Bukas, Is.EqualTo(3));
+        }
+        [Test]
+
+        public void ElegsegesZero()
+        {
+            Assert.That(d.Elegseges, Is.EqualTo(0));
+
+        }
+
+        [Test]
+
+        public void Elegseges()
+        {
+            d.PontFelvesz(49);
+            d.PontFelvesz(50);
+            d.PontFelvesz(55);
+            d.PontFelvesz(60);
+            d.PontFelvesz(61);
+            Assert.That(d.Elegseges, Is.EqualTo(3));
+        }
+
+        [Test]
+
+        public void KozepesZero()
+        {
+            Assert.That(d.Kozepes, Is.EqualTo(0));
+
+        }
+
+        [Test]
+
+        public void Kozepes()
+        {
+            d.PontFelvesz(60);
+            d.PontFelvesz(61);
+            d.PontFelvesz(65);
+            d.PontFelvesz(70);
+            d.PontFelvesz(71);
+            Assert.That(d.Kozepes, Is.EqualTo(3));
+        }
+
+        [Test]
+
+        public void JoZero()
+        {
+            Assert.That(d.Jo, Is.EqualTo(0));
+
+        }
+
+        [Test]
+
+        public void Jo()
+        {
+            d.PontFelvesz(70);
+            d.PontFelvesz(71);
+            d.PontFelvesz(75);
+            d.PontFelvesz(80);
+            d.PontFelvesz(81);
+            Assert.That(d.Jo, Is.EqualTo(3));
+        }
+
+        [Test]
+
+        public void JelesZero()
+        {
+            Assert.That(d.Jeles, Is.EqualTo(0));
+
+        }
+
+        [Test]
+
+        public void Jeles()
+        {
+            d.PontFelvesz(80);
+            d.PontFelvesz(81);
+            d.PontFelvesz(90);
+            d.PontFelvesz(100);
+            Assert.That(d.Jo, Is.EqualTo(3));
+        }
 
     }
 }
