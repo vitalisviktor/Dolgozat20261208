@@ -224,7 +224,7 @@ namespace DolgozatProject.Tests
             d.PontFelvesz(81);
             d.PontFelvesz(90);
             d.PontFelvesz(100);
-            Assert.That(d.Jo, Is.EqualTo(3));
+            Assert.That(d.Jeles, Is.EqualTo(3));
         }
 
     }

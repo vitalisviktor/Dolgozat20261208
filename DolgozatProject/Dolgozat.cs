@@ -58,11 +58,51 @@ namespace DolgozatProject
         }
 
 
-        public int Bukas { get { return 0; } }
-        public int Elegseges { get { return 0; } }
-        public int Kozepes { get { return 0; } }
-        public int Jo { get { return 0; } }
-        public int Jeles { get { return 0; } }
+        public int Bukas { get {
+                int x = 0;
+                foreach (int i in pontok)
+                {
+                    if (i > -1 && i < 50) {
+                        x++;
+                    } }
+                return x;
+            } }
+        public int Elegseges { get { 
+            int x = 0;
+                foreach(int i in pontok){
+                if (i >= 50 && i <= 60)
+                    {
+                        x++;
+                }}
+                return x;
+            } }
+        public int Kozepes { get { 
+            int x = 0;
+                foreach(int i in pontok){
+                if (i >= 61 && i <= 70)
+                    {
+                        x++;
+                }}
+                return x;
+            } }
+        public int Jo { get { 
+            int x = 0;
+                foreach(int i in pontok){
+                if (i >= 71 && i <= 80)
+                    {
+                        x++;
+                }}
+                return x;
+            } }
+        public int Jeles { get { 
+            int x = 0;
+                foreach(int i in pontok){
+                if (i >= 81){
+                        x++;
+                }}
+                return x;
+
+            } }
         public bool Ervenytelen { get { return false; } }
     }
 }
