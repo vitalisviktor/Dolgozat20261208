@@ -227,5 +227,43 @@ namespace DolgozatProject.Tests
             Assert.That(d.Jeles, Is.EqualTo(3));
         }
 
+        [Test]
+
+        public void Gyanus()
+        {
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+
+            Assert.That(d.Gyanus(4), Is.True);
+        }
+
+        [Test]
+
+        public void NoGyanus()
+        {
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+
+            Assert.That(d.Gyanus(5), Is.False);
+        }
+
+        [Test]
+
+        public void NegativeGyanus()
+        {
+            d.PontFelvesz(100);
+
+            Assert.That(() => d.Gyanus(-1), Throws.ArgumentException);
+
+        }
+
+        
+
     }
 }
