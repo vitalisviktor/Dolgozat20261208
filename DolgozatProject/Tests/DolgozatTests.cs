@@ -134,8 +134,14 @@ namespace DolgozatProject.Tests
 
         public void BukasZero()
         {
-            Assert.That(d.Bukas, Is.EqualTo(0));
+            Assert.That(() => d.Bukas, Throws.InvalidOperationException);
 
+        }
+
+        [Test]
+        public void BukasOne(){
+        d.PontFelvesz(10);
+        Assert.That(d.Bukas, Is.EqualTo(1));
         }
 
         [Test]
@@ -153,8 +159,14 @@ namespace DolgozatProject.Tests
 
         public void ElegsegesZero()
         {
-            Assert.That(d.Elegseges, Is.EqualTo(0));
+            Assert.That(() => d.Elegseges, Throws.InvalidOperationException);
 
+        }
+
+        [Test]
+        public void ElegsegsOne(){
+        d.PontFelvesz(55);
+        Assert.That(d.Elegseges, Is.EqualTo(1));
         }
 
         [Test]
@@ -173,8 +185,15 @@ namespace DolgozatProject.Tests
 
         public void KozepesZero()
         {
-            Assert.That(d.Kozepes, Is.EqualTo(0));
+            Assert.That(() => d.Kozepes, Throws.InvalidOperationException);
 
+        }
+
+        [Test]
+        public void KozepesOne()
+        {
+            d.PontFelvesz(65);
+            Assert.That(d.Kozepes, Is.EqualTo(1));
         }
 
         [Test]
@@ -193,8 +212,14 @@ namespace DolgozatProject.Tests
 
         public void JoZero()
         {
-            Assert.That(d.Jo, Is.EqualTo(0));
+            Assert.That(() => d.Jo, Throws.InvalidOperationException);
 
+        }
+
+        [Test]
+        public void JoOne(){
+        d.PontFelvesz(75);
+        Assert.That(d.Jo, Is.EqualTo(1));
         }
 
         [Test]
@@ -213,8 +238,14 @@ namespace DolgozatProject.Tests
 
         public void JelesZero()
         {
-            Assert.That(d.Jeles, Is.EqualTo(0));
+            Assert.That(() => d.Jeles, Throws.InvalidOperationException);
 
+        }
+
+        [Test]
+        public void JelesOne(){
+        d.PontFelvesz(90);
+        Assert.That(d.Jeles, Is.EqualTo(1));
         }
 
         [Test]

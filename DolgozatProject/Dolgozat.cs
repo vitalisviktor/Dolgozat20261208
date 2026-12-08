@@ -79,6 +79,10 @@
         {
             get
             {
+                if (pontok.Count == 0)
+                {
+                    throw new InvalidOperationException("A pontok lista üres.");
+                }
                 int x = 0;
                 foreach (int i in pontok)
                 {
@@ -94,6 +98,10 @@
         {
             get
             {
+                if (pontok.Count == 0)
+                {
+                    throw new InvalidOperationException("A pontok lista üres.");
+                }
                 int x = 0;
                 foreach (int i in pontok)
                 {
@@ -109,6 +117,10 @@
         {
             get
             {
+                if (pontok.Count == 0)
+                {
+                    throw new InvalidOperationException("A pontok lista üres.");
+                }
                 int x = 0;
                 foreach (int i in pontok)
                 {
@@ -124,6 +136,10 @@
         {
             get
             {
+                if (pontok.Count == 0)
+                {
+                    throw new InvalidOperationException("A pontok lista üres.");
+                }
                 int x = 0;
                 foreach (int i in pontok)
                 {
@@ -139,6 +155,10 @@
         {
             get
             {
+                if (pontok.Count == 0)
+                {
+                    throw new InvalidOperationException("A pontok lista üres.");
+                }
                 int x = 0;
                 foreach (int i in pontok)
                 {
