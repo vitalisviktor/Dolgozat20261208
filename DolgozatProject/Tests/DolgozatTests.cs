@@ -301,6 +301,7 @@ namespace DolgozatProject.Tests
             d.PontFelvesz(100);
             d.PontFelvesz(100);
             d.PontFelvesz(100);
+            d.PontFelvesz(100);
 
             d.PontFelvesz(-1);
             d.PontFelvesz(-1);
