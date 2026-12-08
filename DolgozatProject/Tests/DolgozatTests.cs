@@ -255,6 +255,29 @@ namespace DolgozatProject.Tests
 
         [Test]
 
+        public void OneGyanus()
+        {
+            d.PontFelvesz(100);
+            Assert.That(d.Gyanus(0), Is.True);
+
+        }
+
+
+        [Test]
+
+        public void HundredGyanus()
+        {
+            for(int i =  0; i < 100; i++)
+            {
+            d.PontFelvesz(100);
+
+            }
+
+            Assert.That(d.Gyanus(100), Is.False);
+        }
+
+        [Test]
+
         public void NegativeGyanus()
         {
             d.PontFelvesz(100);
