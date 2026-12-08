@@ -142,6 +142,7 @@ namespace DolgozatProject.Tests
 
         public void Bukas()
         {
+            d.PontFelvesz(-1);
             d.PontFelvesz(0);
             d.PontFelvesz(25);
             d.PontFelvesz(49);
