@@ -319,6 +319,23 @@ namespace DolgozatProject.Tests
 
         }
 
+        [Test]
+
+        public void ErvenytelenHalfNotInt()
+        {
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+            d.PontFelvesz(100);
+
+            d.PontFelvesz(-1);
+            d.PontFelvesz(-1);
+            d.PontFelvesz(-1);
+
+            Assert.That(d.Ervenytelen, Is.False);
+
+        }
+
 
     }
 }
